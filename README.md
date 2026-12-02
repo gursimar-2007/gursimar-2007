@@ -9,3 +9,7 @@ building practical software and solving problems.
 - 💻 Exploring Backend Development
 - 🤖 Interested in AI & Machine Learning
 - 🎯 Working towards becoming a strong Software Engineer
+### 🤝 Connect With Me
+
+- LinkedIn: (https://www.linkedin.com/in/gursimar-singh-622001418/)
+- Email: gursimar070@gmail.com
