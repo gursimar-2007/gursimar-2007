@@ -15,13 +15,23 @@ building practical software and solving problems.
 - Email: gursimar070@gmail.com
 
 ## 💻 Languages
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,c,cpp,mysql" />
+  </a>
+</p>
 
-[![My Skills](https://skillicons.dev/icons?i=python,c,cpp,mysql)](https://skillicons.dev)
 
 ## 🛠️ Tools & Technologies
-
-[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,linux)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=github,linux,vscode,git" />
+  </a>
+</p>
 
 ## 🌱 Currently Exploring
-
-[![My Skills](https://skillicons.dev/icons?i=apple,flask,docker)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=apple,flask,docker" />
+  </a>
+</p>
