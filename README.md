@@ -13,3 +13,15 @@ building practical software and solving problems.
 
 - LinkedIn: (https://www.linkedin.com/in/gursimar-singh-622001418/)
 - Email: gursimar070@gmail.com
+
+## 💻 Languages
+
+[![My Skills](https://skillicons.dev/icons?i=python,c,cpp,mysql)](https://skillicons.dev)
+
+## 🛠️ Tools & Technologies
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,linux)](https://skillicons.dev)
+
+## 🌱 Currently Exploring
+
+[![My Skills](https://skillicons.dev/icons?i=apple,flask,docker)](https://skillicons.dev)
