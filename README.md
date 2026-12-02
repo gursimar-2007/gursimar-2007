@@ -11,8 +11,8 @@ building practical software and solving problems.
 - 🎯 Working towards becoming a strong Software Engineer
 ### 🤝 Connect With Me
 
-- LinkedIn: (https://www.linkedin.com/in/gursimar-singh-622001418/)
-- Email: gursimar070@gmail.com
+- [![My Skills](https://skillicons.dev/icons?i=linkedin)](https://skillicons.dev): (https://www.linkedin.com/in/gursimar-singh-622001418/)
+- [![My Skills](https://skillicons.dev/icons?i=gmail)](https://skillicons.dev): gursimar070@gmail.com
 
 ## 💻 Languages
 <p align="center">
