@@ -5,6 +5,8 @@
 I'm an aspiring Software Engineer interested in
 building practical software and solving problems.
 
+<img src="https://readme-typing-svg.herokuapp.com?font=DM+Sans&weight=600&size=20&duration=2600&pause=900&color=0B5CAD&center=true&vCenter=true&width=900&lines=Exploring+AI%2C+Machine+Learning%2C+and+Software+Development;Building+Python+Projects+and+Real-World+Applications;Learning+DSA+%7C+Backend+Development+%7C+SQL;Turning+Ideas+Into+Working+Software+One+Project+at+a+Time" alt="Typing SVG" />
+
 - 🌱 Currently learning Python, C, SQL and DSA
 - 💻 Exploring Backend Development
 - 🤖 Interested in AI & Machine Learning
