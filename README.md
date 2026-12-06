@@ -22,7 +22,7 @@ building practical software and solving problems.
 
   
 </div>
-## 💻 Languages
+### 💻 Languages
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=python,c,cpp,mysql" />
