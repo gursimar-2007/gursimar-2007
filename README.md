@@ -1,9 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:061A40,32:0B5CAD,68:14B8A6,100:F4B942&text=Gursimar&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=CSE%20%28AI%20%26%20ML%29%20Student%20%7C%20Software%20Engineering%20%7C%20AI%2FML%20%7C%20Python%20%7C%20DSA&descAlignY=59&animation=fadeIn" alt="Banner" />
-
-### B.Tech CSE (AI & ML) Student
-
-I'm an aspiring Software Engineer interested in
-building practical software and solving problems.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=250&amp;color=0B5CAD&amp;text=Gursimar%20Singh&amp;fontColor=ffffff&amp;fontSize=50&amp;fontAlignY=38&amp;desc=Aspiring%20Software%20Engineer%20%7C%20AI%20Developer&amp;descAlignY=59" alt="Gursimar Singh Banner"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=DM+Sans&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Exploring+AI%2C+Machine+Learning%2C+and+Software+Development;Building+Python+Projects+and+Real-World+Applications;Learning+DSA+%7C+Backend+Development+%7C+SQL;Turning+Ideas+Into+Working+Software+One+Project+at+a+Time" alt="Typing SVG" />
 
@@ -22,11 +17,12 @@ building practical software and solving problems.
 
   
 </div>
-### 💻 Languages
+
+
+## 💻 Languages
+
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,c,cpp,mysql" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,mysql" alt="Python, C, C++, MySQL"/>
 </p>
 
 
